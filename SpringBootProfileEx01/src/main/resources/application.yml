@@ -1,0 +1,28 @@
+my:
+  db:
+    driver: mysql
+    url: jdbc:mysql
+    user: ashok
+    pwd: Mdarman@786
+
+---
+
+spring:
+  profiles: prod
+my:
+  db:
+    driver: postgre
+    url: jdbc:postgre
+    user: ashok
+    pwd: Mdarman@786
+
+---
+
+spring:
+  profiles: qa
+my:
+  db:
+    driver: postgre
+    url: jdbc:postgre
+    user: ashok
+    pwd: Mdarman@786

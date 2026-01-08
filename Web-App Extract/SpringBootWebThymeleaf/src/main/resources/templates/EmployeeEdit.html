@@ -1,0 +1,26 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Welcome to Employee edit page</title>
+</head>
+<body>
+    <h2><center>Employee Edit page ! </center></h2>
+    <pre>
+    <form action="/v1/api/employee/update" method="POST" th:object=${employee}>
+     
+     ID     : <input type="text" th:field="*{empId}" readonly="true">
+     NAME   : <input type="text" th:field="*{empName}">
+     SALARY : <input type="text" th:field="*{empSal}">
+
+     DEPT   : <select th:field="*{empDept}">
+              <option value="DEV">DEV</option>
+              <option value="QA">QA</option>
+              <option value="BA">BA</option>
+              </select>
+
+     <input type="submit" value="UPDATE">
+     
+    </pre>
+    
+     <b>[[${message}]]</b>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Welcome to Registration Form</title>
+</head>
+<body>
+    <h2><center>WELCOME TO Registration Form ! </center></h2>
+    <pre>
+    <form action="/v1/api/employee/save" method="POST">
+
+     NAME   : <input type="text" name="empName">
+     SALARY : <input type="text" name="empSal">
+
+     DEPT   : <select name="empDept">
+              <option value="DEV">DEV</option>
+              <option value="QA">QA</option>
+              <option value="BA">BA</option>
+              </select>
+
+     <input type="submit" value="CREATE">
+     
+    </pre>
+    
+    <h3 style="color:green; text-align:center;" th:text="${message}">
+    </h3>
+
+</body>
+</html>

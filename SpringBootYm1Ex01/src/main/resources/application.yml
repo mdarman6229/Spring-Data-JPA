@@ -1,0 +1,17 @@
+my:
+    app:
+      cob: 
+        providers:  doDaddy
+        expExist:  INACTIVE
+      host: smtp.gmial.com
+      port: 885
+      username: smaple
+      password : ashok
+      protocols :
+       - SBMS
+       - SBMS2
+       - SBMS22
+      headers: 
+        modified : true;
+        version  : 3.2A
+        content  : JSON

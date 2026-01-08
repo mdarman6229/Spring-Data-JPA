@@ -1,0 +1,17 @@
+server:
+  port: 8087
+
+my:
+  app:
+    host: smtp.gmail.com
+    port: 808
+    username: sample
+    password: "Mdarman@786"
+    protocols:    
+    - SMPTS 
+    - SMPTW   
+    - SMP2S
+    headers:
+      modification: true
+      version: 3.2A
+      content: JSON
